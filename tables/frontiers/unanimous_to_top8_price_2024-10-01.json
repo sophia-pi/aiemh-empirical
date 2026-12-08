@@ -1,0 +1,409 @@
+[
+ {
+  "cost_units": 0,
+  "errors": 10263,
+  "group_size": 1,
+  "default_model": "constant/D",
+  "panel_models": []
+ },
+ {
+  "cost_units": 48632,
+  "errors": 3150,
+  "group_size": 1,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": []
+ },
+ {
+  "cost_units": 97264,
+  "errors": 3119,
+  "group_size": 3,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": [
+   "google/gemini-1.5-flash-002",
+   "constant/C"
+  ]
+ },
+ {
+  "cost_units": 202786,
+  "errors": 2936,
+  "group_size": 3,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002"
+  ]
+ },
+ {
+  "cost_units": 203251,
+  "errors": 2922,
+  "group_size": 3,
+  "default_model": "microsoft/phi-3-small-8k-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "google/gemini-1.5-flash-002"
+  ]
+ },
+ {
+  "cost_units": 468627,
+  "errors": 2855,
+  "group_size": 3,
+  "default_model": "microsoft/phi-3-medium-4k-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "google/gemini-1.5-flash-002"
+  ]
+ },
+ {
+  "cost_units": 525517,
+  "errors": 2850,
+  "group_size": 3,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "openai/gpt-4o-mini-2024-07-18"
+  ]
+ },
+ {
+  "cost_units": 619010,
+  "errors": 2680,
+  "group_size": 1,
+  "default_model": "meta/llama-3.1-70b-instruct-turbo",
+  "panel_models": []
+ },
+ {
+  "cost_units": 644580,
+  "errors": 2423,
+  "group_size": 1,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": []
+ },
+ {
+  "cost_units": 798734,
+  "errors": 2422,
+  "group_size": 4,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "constant/C"
+  ]
+ },
+ {
+  "cost_units": 847366,
+  "errors": 2419,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "constant/C"
+  ]
+ },
+ {
+  "cost_units": 904721,
+  "errors": 2416,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-small-8k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 910888,
+  "errors": 1908,
+  "group_size": 1,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": []
+ },
+ {
+  "cost_units": 1173302,
+  "errors": 1905,
+  "group_size": 5,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "mistralai/open-mistral-nemo-2407",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1279289,
+  "errors": 1904,
+  "group_size": 6,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-small-8k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "mistralai/open-mistral-nemo-2407",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1299918,
+  "errors": 1902,
+  "group_size": 6,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "mistralai/open-mistral-nemo-2407",
+   "meta/llama-3.1-8b-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1335607,
+  "errors": 1901,
+  "group_size": 5,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "ai21/jamba-instruct",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1342224,
+  "errors": 1900,
+  "group_size": 6,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "ai21/jamba-1.5-mini",
+   "meta/llama-3.1-8b-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1375665,
+  "errors": 1899,
+  "group_size": 6,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "anthropic/claude-3-haiku-20240307",
+   "meta/llama-3.1-8b-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1436405,
+  "errors": 1897,
+  "group_size": 5,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1526501,
+  "errors": 1896,
+  "group_size": 6,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "anthropic/claude-3-haiku-20240307",
+   "mistralai/mistral-7b-v0.1",
+   "meta/llama-3.1-8b-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1563021,
+  "errors": 1894,
+  "group_size": 6,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "meta/llama-3.1-8b-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1709622,
+  "errors": 1879,
+  "group_size": 5,
+  "default_model": "google/gemini-1.5-pro-002",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 2235090,
+  "errors": 1797,
+  "group_size": 1,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": []
+ },
+ {
+  "cost_units": 2624120,
+  "errors": 1796,
+  "group_size": 6,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "mistralai/open-mistral-nemo-2407",
+   "meta/llama-3.2-11b-vision-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 2672752,
+  "errors": 1795,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "mistralai/open-mistral-nemo-2407",
+   "meta/llama-3.2-11b-vision-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 2929305,
+  "errors": 1794,
+  "group_size": 9,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-small-8k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "ai21/jamba-1.5-mini",
+   "mistralai/open-mistral-nemo-2407",
+   "meta/llama-3.2-11b-vision-instruct-turbo",
+   "constant/A"
+  ]
+ },
+ {
+  "cost_units": 2995483,
+  "errors": 1793,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "mistralai/open-mistral-nemo-2407",
+   "meta/llama-3.2-11b-vision-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 2995580,
+  "errors": 1789,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002",
+   "cohere/command-r",
+   "mistralai/open-mistral-nemo-2407",
+   "meta/llama-3.2-11b-vision-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3145978,
+  "errors": 1767,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3194610,
+  "errors": 1766,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "google/gemini-1.5-flash-001"
+  ]
+ },
+ {
+  "cost_units": 3272594,
+  "errors": 1761,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "meta/llama-3.2-11b-vision-instruct-turbo",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3718545,
+  "errors": 1750,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "google/gemini-1.5-flash-001",
+   "databricks/dbrx-instruct"
+  ]
+ },
+ {
+  "cost_units": 3790558,
+  "errors": 1717,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "qwen/qwen2-72b-instruct"
+  ]
+ },
+ {
+  "cost_units": 4701446,
+  "errors": 1708,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct"
+  ]
+ },
+ {
+  "cost_units": 4904678,
+  "errors": 1644,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "openai/gpt-4o-2024-08-06"
+  ]
+ },
+ {
+  "cost_units": 5607948,
+  "errors": 1642,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "meta/llama-3.1-405b-instruct-turbo"
+  ]
+ }
+]

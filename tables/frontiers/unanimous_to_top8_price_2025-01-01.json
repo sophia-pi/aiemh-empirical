@@ -1,0 +1,218 @@
+[
+ {
+  "cost_units": 0,
+  "errors": 10263,
+  "group_size": 1,
+  "default_model": "constant/D",
+  "panel_models": []
+ },
+ {
+  "cost_units": 26196,
+  "errors": 4307,
+  "group_size": 1,
+  "default_model": "amazon/nova-micro-v1:0",
+  "panel_models": []
+ },
+ {
+  "cost_units": 44907,
+  "errors": 3317,
+  "group_size": 1,
+  "default_model": "amazon/nova-lite-v1:0",
+  "panel_models": []
+ },
+ {
+  "cost_units": 48632,
+  "errors": 3150,
+  "group_size": 1,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": []
+ },
+ {
+  "cost_units": 72871,
+  "errors": 2690,
+  "group_size": 1,
+  "default_model": "google/gemini-2.0-flash-exp",
+  "panel_models": []
+ },
+ {
+  "cost_units": 97723,
+  "errors": 1859,
+  "group_size": 1,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": []
+ },
+ {
+  "cost_units": 264133,
+  "errors": 1855,
+  "group_size": 5,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "google/gemini-1.5-flash-001",
+   "amazon/nova-lite-v1:0",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 311056,
+  "errors": 1851,
+  "group_size": 4,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "microsoft/phi-3-medium-4k-instruct",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 325213,
+  "errors": 1850,
+  "group_size": 5,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "microsoft/phi-3-small-8k-instruct",
+   "google/gemini-1.5-flash-002",
+   "constant/A"
+  ]
+ },
+ {
+  "cost_units": 419316,
+  "errors": 1849,
+  "group_size": 5,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "microsoft/phi-3-medium-4k-instruct",
+   "mistralai/open-mistral-nemo-2407",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 425704,
+  "errors": 1848,
+  "group_size": 6,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "amazon/nova-lite-v1:0",
+   "anthropic/claude-3-haiku-20240307",
+   "amazon/nova-micro-v1:0",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 448140,
+  "errors": 1844,
+  "group_size": 6,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "google/gemini-1.5-flash-001",
+   "amazon/nova-lite-v1:0",
+   "anthropic/claude-3-haiku-20240307",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 482476,
+  "errors": 1840,
+  "group_size": 5,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "upstage/solar-pro-241126",
+   "microsoft/phi-3-small-8k-instruct",
+   "constant/A"
+  ]
+ },
+ {
+  "cost_units": 617015,
+  "errors": 1839,
+  "group_size": 6,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "google/gemini-1.5-flash-001",
+   "openai/gpt-4o-mini-2024-07-18",
+   "anthropic/claude-3-haiku-20240307",
+   "mistralai/open-mistral-nemo-2407"
+  ]
+ },
+ {
+  "cost_units": 636630,
+  "errors": 1835,
+  "group_size": 6,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-2.0-flash-exp",
+   "upstage/solar-pro-241126",
+   "microsoft/phi-3-small-8k-instruct",
+   "openai/gpt-4o-mini-2024-07-18",
+   "google/gemini-1.5-flash-002"
+  ]
+ },
+ {
+  "cost_units": 789604,
+  "errors": 1819,
+  "group_size": 4,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "meta/llama-3.1-70b-instruct-turbo",
+   "google/gemini-2.0-flash-exp",
+   "constant/A"
+  ]
+ },
+ {
+  "cost_units": 969793,
+  "errors": 1816,
+  "group_size": 5,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-2.0-flash-exp",
+   "microsoft/phi-3-small-8k-instruct",
+   "google/gemini-1.5-flash-002"
+  ]
+ },
+ {
+  "cost_units": 981128,
+  "errors": 1724,
+  "group_size": 3,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "google/gemini-2.0-flash-exp"
+  ]
+ },
+ {
+  "cost_units": 2378684,
+  "errors": 1655,
+  "group_size": 3,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "anthropic/claude-3-5-sonnet-20241022",
+   "google/gemini-2.0-flash-exp"
+  ]
+ },
+ {
+  "cost_units": 2666957,
+  "errors": 1633,
+  "group_size": 3,
+  "default_model": "deepseek-ai/deepseek-v3",
+  "panel_models": [
+   "google/gemini-1.5-pro-002",
+   "openai/gpt-4o-2024-08-06"
+  ]
+ },
+ {
+  "cost_units": 3116347,
+  "errors": 1577,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20241022",
+  "panel_models": [
+   "deepseek-ai/deepseek-v3",
+   "google/gemini-1.5-pro-002"
+  ]
+ }
+]

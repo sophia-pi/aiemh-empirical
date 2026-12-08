@@ -1,0 +1,508 @@
+[
+ {
+  "cost_units": 0,
+  "errors": 10263,
+  "group_size": 1,
+  "default_model": "constant/D",
+  "panel_models": []
+ },
+ {
+  "cost_units": 69822,
+  "errors": 6097,
+  "group_size": 1,
+  "default_model": "microsoft/phi-2",
+  "panel_models": []
+ },
+ {
+  "cost_units": 139284,
+  "errors": 4860,
+  "group_size": 1,
+  "default_model": "meta/llama-3-8b",
+  "panel_models": []
+ },
+ {
+  "cost_units": 184007,
+  "errors": 3790,
+  "group_size": 1,
+  "default_model": "anthropic/claude-3-haiku-20240307",
+  "panel_models": []
+ },
+ {
+  "cost_units": 254698,
+  "errors": 3150,
+  "group_size": 1,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": []
+ },
+ {
+  "cost_units": 607220,
+  "errors": 3148,
+  "group_size": 5,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": [
+   "google/gemma-7b",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/A"
+  ]
+ },
+ {
+  "cost_units": 626061,
+  "errors": 3094,
+  "group_size": 3,
+  "default_model": "google/gemini-1.5-flash-001",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 626778,
+  "errors": 2994,
+  "group_size": 1,
+  "default_model": "meta/llama-3-70b",
+  "panel_models": []
+ },
+ {
+  "cost_units": 644580,
+  "errors": 2423,
+  "group_size": 1,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": []
+ },
+ {
+  "cost_units": 1201352,
+  "errors": 2422,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "meta/llama-2-7b",
+   "allenai/olmo-7b",
+   "constant/C"
+  ]
+ },
+ {
+  "cost_units": 1221717,
+  "errors": 2421,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "meta/llama-2-13b",
+   "allenai/olmo-7b",
+   "constant/C"
+  ]
+ },
+ {
+  "cost_units": 1269772,
+  "errors": 2420,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "anthropic/claude-3-haiku-20240307",
+   "microsoft/phi-2",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1339108,
+  "errors": 2419,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "anthropic/claude-3-haiku-20240307",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1408930,
+  "errors": 2417,
+  "group_size": 6,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "anthropic/claude-3-haiku-20240307",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1421298,
+  "errors": 2413,
+  "group_size": 6,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "microsoft/phi-3-medium-4k-instruct",
+   "anthropic/claude-3-haiku-20240307",
+   "01-ai/yi-6b",
+   "microsoft/phi-2",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1454648,
+  "errors": 2410,
+  "group_size": 5,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct",
+   "anthropic/claude-3-haiku-20240307",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1526056,
+  "errors": 2398,
+  "group_size": 4,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "meta/llama-3-70b",
+   "google/gemini-1.5-flash-001",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1642721,
+  "errors": 2385,
+  "group_size": 3,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "meta/llama-3-70b",
+   "microsoft/phi-3-medium-4k-instruct"
+  ]
+ },
+ {
+  "cost_units": 1826728,
+  "errors": 2381,
+  "group_size": 4,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "meta/llama-3-70b",
+   "microsoft/phi-3-medium-4k-instruct",
+   "anthropic/claude-3-haiku-20240307"
+  ]
+ },
+ {
+  "cost_units": 1897419,
+  "errors": 2352,
+  "group_size": 4,
+  "default_model": "qwen/qwen2-72b-instruct",
+  "panel_models": [
+   "meta/llama-3-70b",
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct"
+  ]
+ },
+ {
+  "cost_units": 2235090,
+  "errors": 1797,
+  "group_size": 1,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": []
+ },
+ {
+  "cost_units": 3051186,
+  "errors": 1796,
+  "group_size": 8,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "meta/llama-3-8b",
+   "google/gemma-7b",
+   "mistralai/mistral-7b-instruct-v0.3",
+   "microsoft/phi-2",
+   "meta/llama-2-7b",
+   "allenai/olmo-7b",
+   "constant/A"
+  ]
+ },
+ {
+  "cost_units": 3191311,
+  "errors": 1794,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "anthropic/claude-3-haiku-20240307",
+   "qwen/qwen1.5-14b",
+   "qwen/qwen1.5-7b",
+   "meta/llama-2-7b",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 3306649,
+  "errors": 1793,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct",
+   "qwen/qwen1.5-14b",
+   "microsoft/phi-2",
+   "meta/llama-2-7b",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 3340793,
+  "errors": 1791,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "ai21/jamba-instruct",
+   "cohere/command-r",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3492319,
+  "errors": 1790,
+  "group_size": 8,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "ai21/jamba-instruct",
+   "cohere/command-r",
+   "01-ai/yi-6b",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3588094,
+  "errors": 1788,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "meta/llama-3-8b",
+   "01-ai/yi-6b",
+   "meta/llama-2-7b",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 3656010,
+  "errors": 1787,
+  "group_size": 6,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "qwen/qwen1.5-32b",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3864728,
+  "errors": 1786,
+  "group_size": 8,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-flash-001",
+   "databricks/dbrx-instruct",
+   "ai21/jamba-instruct",
+   "cohere/command-r",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 3947298,
+  "errors": 1785,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "microsoft/phi-3-medium-4k-instruct",
+   "google/gemini-1.0-pro-001",
+   "qwen/qwen1.5-14b",
+   "meta/llama-2-7b",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 4027373,
+  "errors": 1784,
+  "group_size": 7,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "microsoft/phi-3-medium-4k-instruct",
+   "qwen/qwen1.5-32b",
+   "microsoft/phi-2",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 4351533,
+  "errors": 1783,
+  "group_size": 8,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct",
+   "qwen/qwen1.5-32b",
+   "meta/llama-3-8b",
+   "allenai/olmo-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 4730092,
+  "errors": 1782,
+  "group_size": 6,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "qwen/qwen1.5-72b",
+   "mistralai/mixtral-8x22b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 5263045,
+  "errors": 1780,
+  "group_size": 6,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "microsoft/phi-3-medium-4k-instruct",
+   "mistralai/mixtral-8x22b",
+   "mistralai/mistral-small-2402"
+  ]
+ },
+ {
+  "cost_units": 5306010,
+  "errors": 1777,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "databricks/dbrx-instruct",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 6064935,
+  "errors": 1766,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct",
+   "qwen/qwen1.5-72b"
+  ]
+ },
+ {
+  "cost_units": 6638797,
+  "errors": 1764,
+  "group_size": 5,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "mistralai/mixtral-8x22b"
+  ]
+ },
+ {
+  "cost_units": 7022379,
+  "errors": 1762,
+  "group_size": 5,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct",
+   "qwen/qwen1.5-72b",
+   "mistralai/mixtral-8x22b"
+  ]
+ },
+ {
+  "cost_units": 7277077,
+  "errors": 1760,
+  "group_size": 6,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "qwen/qwen1.5-72b",
+   "mistralai/mixtral-8x22b"
+  ]
+ },
+ {
+  "cost_units": 7438667,
+  "errors": 1759,
+  "group_size": 6,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "mistralai/mixtral-8x22b",
+   "mistralai/mistral-small-2402"
+  ]
+ },
+ {
+  "cost_units": 7604212,
+  "errors": 1758,
+  "group_size": 5,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "openai/gpt-4o-2024-05-13",
+   "qwen/qwen2-72b-instruct",
+   "google/gemini-1.5-flash-001",
+   "mistralai/mixtral-8x22b"
+  ]
+ },
+ {
+  "cost_units": 7738545,
+  "errors": 1752,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "google/gemini-1.5-pro-001",
+   "qwen/qwen2-72b-instruct",
+   "01-ai/yi-large-preview"
+  ]
+ },
+ {
+  "cost_units": 8294475,
+  "errors": 1715,
+  "group_size": 3,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "openai/gpt-4o-2024-05-13",
+   "google/gemini-1.5-pro-001"
+  ]
+ },
+ {
+  "cost_units": 19334925,
+  "errors": 1709,
+  "group_size": 4,
+  "default_model": "anthropic/claude-3-5-sonnet-20240620",
+  "panel_models": [
+   "anthropic/claude-3-opus-20240229",
+   "openai/gpt-4o-2024-05-13",
+   "google/gemini-1.5-pro-001"
+  ]
+ }
+]

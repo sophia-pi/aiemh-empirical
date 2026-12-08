@@ -1,0 +1,17 @@
+model,output,score_A,score_B,score_C,score_D
+(offset),,100.0,100.0,100.0,99.0
+anthropic/claude-3-5-sonnet-20241022,A,100.0,83.0,89.0,87.0
+anthropic/claude-3-5-sonnet-20241022,B,98.0,100.0,94.0,100.0
+anthropic/claude-3-5-sonnet-20241022,C,99.0,92.0,100.0,97.0
+anthropic/claude-3-5-sonnet-20241022,D,99.0,89.0,94.0,100.0
+anthropic/claude-3-5-sonnet-20241022,no-parse,-100.0,-100.0,100.0,-100.0
+deepseek-ai/deepseek-v3,A,100.0,100.0,96.0,97.0
+deepseek-ai/deepseek-v3,B,90.0,100.0,95.0,91.0
+deepseek-ai/deepseek-v3,C,91.0,93.0,100.0,90.0
+deepseek-ai/deepseek-v3,D,92.0,100.0,100.0,100.0
+deepseek-ai/deepseek-v3,no-parse,-100.0,-100.0,-100.0,-100.0
+google/gemini-1.5-pro-002,A,100.0,97.0,95.0,100.0
+google/gemini-1.5-pro-002,B,92.0,100.0,93.0,96.0
+google/gemini-1.5-pro-002,C,96.0,100.0,100.0,100.0
+google/gemini-1.5-pro-002,D,84.0,95.0,93.0,100.0
+google/gemini-1.5-pro-002,no-parse,-100.0,-100.0,-100.0,-100.0

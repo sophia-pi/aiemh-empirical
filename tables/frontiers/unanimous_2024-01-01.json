@@ -1,0 +1,209 @@
+[
+ {
+  "cost_units": 0,
+  "errors": 10263,
+  "group_size": 1,
+  "default_model": "constant/D",
+  "panel_models": []
+ },
+ {
+  "cost_units": 123740,
+  "errors": 6192,
+  "group_size": 1,
+  "default_model": "mistralai/mistral-7b-v0.1",
+  "panel_models": []
+ },
+ {
+  "cost_units": 151526,
+  "errors": 5202,
+  "group_size": 1,
+  "default_model": "01-ai/yi-6b",
+  "panel_models": []
+ },
+ {
+  "cost_units": 320589,
+  "errors": 4279,
+  "group_size": 1,
+  "default_model": "google/gemini-1.0-pro-001",
+  "panel_models": []
+ },
+ {
+  "cost_units": 478722,
+  "errors": 4113,
+  "group_size": 1,
+  "default_model": "mistralai/mixtral-8x7b-32kseqlen",
+  "panel_models": []
+ },
+ {
+  "cost_units": 606104,
+  "errors": 3348,
+  "group_size": 1,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": []
+ },
+ {
+  "cost_units": 1424416,
+  "errors": 3345,
+  "group_size": 6,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "google/gemini-1.0-pro-001",
+   "01-ai/yi-6b",
+   "meta/llama-2-13b",
+   "meta/llama-2-7b",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1565917,
+  "errors": 3335,
+  "group_size": 4,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "google/gemini-1.0-pro-001",
+   "anthropic/claude-instant-1.2",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 1567621,
+  "errors": 3321,
+  "group_size": 4,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "google/gemini-1.0-pro-001",
+   "google/text-bison@001",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 2457172,
+  "errors": 3318,
+  "group_size": 5,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "meta/llama-2-70b",
+   "anthropic/claude-instant-1.2",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 2685567,
+  "errors": 3314,
+  "group_size": 5,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "google/gemini-1.0-pro-001",
+   "anthropic/claude-instant-1.2",
+   "google/text-bison@001"
+  ]
+ },
+ {
+  "cost_units": 3091713,
+  "errors": 3313,
+  "group_size": 5,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "google/gemini-1.0-pro-001",
+   "openai/gpt-3.5-turbo-0613",
+   "google/text-bison@001"
+  ]
+ },
+ {
+  "cost_units": 3730937,
+  "errors": 3301,
+  "group_size": 6,
+  "default_model": "01-ai/yi-34b",
+  "panel_models": [
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "google/gemini-1.0-pro-001",
+   "anthropic/claude-instant-1.2",
+   "openai/gpt-3.5-turbo-0613",
+   "google/text-bison@001"
+  ]
+ },
+ {
+  "cost_units": 6411775,
+  "errors": 3090,
+  "group_size": 1,
+  "default_model": "google/text-unicorn@001",
+  "panel_models": []
+ },
+ {
+  "cost_units": 6985800,
+  "errors": 2666,
+  "group_size": 1,
+  "default_model": "openai/gpt-4-1106-preview",
+  "panel_models": []
+ },
+ {
+  "cost_units": 8233542,
+  "errors": 2661,
+  "group_size": 5,
+  "default_model": "openai/gpt-4-1106-preview",
+  "panel_models": [
+   "01-ai/yi-34b",
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "meta/llama-2-7b",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 8711554,
+  "errors": 2656,
+  "group_size": 5,
+  "default_model": "openai/gpt-4-1106-preview",
+  "panel_models": [
+   "01-ai/yi-34b",
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "google/text-bison@001",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 8966664,
+  "errors": 2654,
+  "group_size": 6,
+  "default_model": "openai/gpt-4-1106-preview",
+  "panel_models": [
+   "01-ai/yi-34b",
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "meta/llama-2-70b",
+   "meta/llama-2-7b",
+   "constant/B"
+  ]
+ },
+ {
+  "cost_units": 9350778,
+  "errors": 2652,
+  "group_size": 6,
+  "default_model": "openai/gpt-4-1106-preview",
+  "panel_models": [
+   "01-ai/yi-34b",
+   "mistralai/mixtral-8x7b-32kseqlen",
+   "anthropic/claude-instant-1.2",
+   "google/text-bison@001",
+   "constant/D"
+  ]
+ },
+ {
+  "cost_units": 14003679,
+  "errors": 2587,
+  "group_size": 3,
+  "default_model": "google/text-unicorn@001",
+  "panel_models": [
+   "openai/gpt-4-1106-preview",
+   "01-ai/yi-34b"
+  ]
+ },
+ {
+  "cost_units": 20927400,
+  "errors": 2246,
+  "group_size": 1,
+  "default_model": "openai/gpt-4-0613",
+  "panel_models": []
+ }
+]

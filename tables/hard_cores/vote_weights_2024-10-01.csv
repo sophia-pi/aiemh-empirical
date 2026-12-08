@@ -1,0 +1,17 @@
+model,output,score_A,score_B,score_C,score_D
+(offset),,100.0,92.0,96.0,100.0
+anthropic/claude-3-5-sonnet-20240620,A,100.0,97.0,100.0,100.0
+anthropic/claude-3-5-sonnet-20240620,B,86.0,100.0,100.0,100.0
+anthropic/claude-3-5-sonnet-20240620,C,82.0,83.0,100.0,97.0
+anthropic/claude-3-5-sonnet-20240620,D,73.0,85.0,90.0,100.0
+anthropic/claude-3-5-sonnet-20240620,no-parse,-100.0,-100.0,-100.0,-100.0
+google/gemini-1.5-pro-002,A,100.0,85.0,82.0,74.0
+google/gemini-1.5-pro-002,B,100.0,100.0,87.0,76.0
+google/gemini-1.5-pro-002,C,100.0,98.0,100.0,87.0
+google/gemini-1.5-pro-002,D,100.0,98.0,-100.0,89.0
+google/gemini-1.5-pro-002,no-parse,-100.0,-100.0,-100.0,-100.0
+openai/gpt-4o-2024-08-06,A,100.0,95.0,100.0,98.0
+openai/gpt-4o-2024-08-06,B,88.0,100.0,91.0,89.0
+openai/gpt-4o-2024-08-06,C,90.0,100.0,100.0,100.0
+openai/gpt-4o-2024-08-06,D,88.0,98.0,91.0,100.0
+openai/gpt-4o-2024-08-06,no-parse,100.0,-100.0,-100.0,-100.0
